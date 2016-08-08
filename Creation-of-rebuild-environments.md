@@ -19,6 +19,18 @@ New environment is created with `rbld create`:
 
 `ubuntu:15.10` in this example is a name of [Ubuntu 15.10 image](https://hub.docker.com/_/ubuntu/) from Docker Hub's.
 
+Or:
+
+    [test@rebuild-fedora23-1 ~]$ rbld create --basefile alpine34.tar.gz alpine34
+
+    Building environment...
+
+    ...
+
+    Successfully created alpine34:initial
+
+`alpine34.tar.gz` in this example is a name of archive with compressed file system snapshot of [Alpine Linux 3.4](https://www.alpinelinux.org).
+
 # rbld modify
 
 Created or deployed environment may be modified with `rbld modify`. Just as running environments there are two modes.
