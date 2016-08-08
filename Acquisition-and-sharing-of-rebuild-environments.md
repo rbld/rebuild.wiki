@@ -1,9 +1,3 @@
----
-
-[[_TOC_]]
-
----
-
 # rbld search
 Having rebuild installed and registry location configured one may obtain list of environments published to the registry with `rbld search`:
 

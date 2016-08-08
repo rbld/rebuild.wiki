@@ -1,9 +1,3 @@
----
-
-[[_TOC_]]
-
----
-
 # rbld create
 
 New environment is created with `rbld create`:

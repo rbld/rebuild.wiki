@@ -1,9 +1,3 @@
----
-
-[[_TOC_]]
-
----
-
 # rebuild run
 
 ## Immediate mode
