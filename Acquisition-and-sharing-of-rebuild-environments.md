@@ -53,3 +53,25 @@ List of deployed and created environments may be obtained with `rbld list`:
 Deployed and newly created environments that are not needed anymore can be deleted with `rbld rm`:
 
     [test@rebuild-fedora23-1 ~]$ rbld rm qemu-fc20:v001
+
+# rbld save
+
+Deployed and newly created environments may be saved to a file with `rbld save`:
+
+    [test@rebuild-fedora23-1 ~]$ rbld save qemu-fc20:v001
+
+    Successfully saved environment qemu-fc20:v001 to qemu-fc20-v001.rbld
+
+or
+
+    [test@rebuild-fedora23-1 ~]$ rbld save qemu-fc20:v001 fc20-backup.rbld
+
+    Successfully saved environment qemu-fc20:v001 to fc20-backup.rbld
+
+# rbld load
+
+Environment may be loaded from file with `rbld load`:
+
+    [test@rebuild-fedora23-1 ~]$ rbld load qemu-fc20-v001.rbld
+
+    Successfully loaded environment from qemu-fc20-v001.rbld
