@@ -12,7 +12,7 @@ either relying on package managers to preserve and replicate package sets or use
 Both of these ways are flawed. Package managers fail to provide single environment for components
 with conflicting build dependencies. Separate machines are heavy and fail to provide seamless user experience.
 
-Rebuild is utilising modern containerisation technologies carefully tuned to combine isolation missed by package managers
+Rebuild utilises modern containerisation technologies carefully tuned to combine isolation missed by package managers
 with operation comfort and lightness missed by separate machines.
 
 The basic concept of rebuild is "environment". And you can [create, run and share](Client CLI) environments with rebuild.
@@ -40,9 +40,9 @@ Rebuild application can communicate with Docker Hub and private docker registry 
 
 ## The underlying technology
 
-Rebuild is written in bash and uses shell utilities which are available on virtually any modern operating system.
+Rebuild is written in Ruby and runs on any modern operating system.
 
-rebuild takes advantage of [docker engine](https://docs.docker.com/engine/understanding-docker/) to create and run self-sufficient isolated environments. This makes rebuild work on [any platform](https://docs.docker.com/engine/installation/) that supports docker command line.
+Rebuild takes advantage of [docker engine](https://docs.docker.com/engine/understanding-docker/) to create and run self-sufficient isolated environments. This makes it work on [any platform](https://docs.docker.com/engine/installation/) supported by Docker.
 
 ## Rebuild license
 

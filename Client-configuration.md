@@ -1,7 +1,7 @@
 ### Rebuild client configuration
 ----
 
-Rebuild client configuration is stored in `rebuild.conf` (located in `/usr/local/etc/rebuild.conf` by default).
+Rebuild client configuration is stored in `rebuild.conf` (located in `$HOME/.rbld/rebuild.conf` after installation).
 
 #### Configuring remote
 
@@ -16,6 +16,6 @@ In order to use rebuild `deploy` and `publish` features environment registry loc
 
 ---
 
-    user@localhost:~$ cat /usr/local/etc/rebuild.conf 
+    user@localhost:~$ cat $HOME/.rbld/rebuild.conf
     REMOTE_NAME=origin
     REMOTE_origin="10.0.110.110:5000"

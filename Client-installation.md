@@ -1,7 +1,14 @@
 ### Rebuild client installation
 ----
 
-Rebuild client requires [docker](https://www.docker.com) engine 1.9.1 or newer and bash.
+Rebuild client requires [docker](https://www.docker.com) engine 1.9.1 or newer and Ruby 2.0.0 or newer.
+
+#### Installing Ruby
+
+---
+
+ Ruby installation for various operating systems and distributions is described at 
+[[https://www.ruby-lang.org/en/documentation/installation/]].
 
 #### Installing docker
 
@@ -30,11 +37,9 @@ For the best experience following docker engine tuning is recommended
 
 ---
 
-Rebuild is installed from source tree. Get the required version from rebuild repository or released source tarballs, cd into `cli` subfolder of the source tree and run `make install` as super user.
+Rebuild is available at rubygems.org:
 
-    git clone https://github.com/daynix/rebuild.git
-    cd rebuild/cli
-    sudo make install
+    gem install rbld
 
 ##### Testing installation
 
