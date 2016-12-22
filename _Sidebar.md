@@ -9,3 +9,4 @@
   - [Creation of environments](Creation of rebuild environments)
 - [[Registry installation]]
 - [[Contributor's area]]
+- [[Debugging and error reporting]]
