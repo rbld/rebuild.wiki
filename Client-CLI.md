@@ -26,6 +26,7 @@ Main rebuild client application is `rbld`. Run `rbld help` to get usage statemen
       run
       search
       status
+      version
 ----
     user@localhost:~$ rbld help create
 
