@@ -36,7 +36,7 @@ Distinctive feature of rebuild environments is seamless user experience. Working
 
 Rebuild is a CLI application installed on user machine or build server. This application does all build environment related tasks, namely creation or acquisition, running and sharing.
 
-Rebuild application can communicate with Docker Hub and private docker registry servers to publish and deploy build environments.
+Rebuild application can use Docker Hub, private docker registry or native Rebuild registry to share build environments.
 
 ## The underlying technology
 

@@ -18,6 +18,5 @@ Preferred way to submit patches is via [GitHub pull request](https://help.github
 
 For a foreseen future we have following backlog:
 
-- Add support for additional registry options besides Docker Registry
 - Support multiple remotes
 - You name it... (file a feature request!)
