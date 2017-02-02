@@ -19,4 +19,5 @@ Preferred way to submit patches is via [GitHub pull request](https://help.github
 For a foreseen future we have following backlog:
 
 - Support multiple remotes
+- Support Windows environments with new Windows 10/Server 2016 containers
 - You name it... (file a feature request!)
