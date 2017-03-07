@@ -15,11 +15,17 @@ For Docker registries, `rebuild.conf` should look like:
     REMOTE_TYPE_origin="docker"
     REMOTE_origin="<REGISTRY IP>:<REGISTRY PORT>"
 
-And for native Rebuild registry:
+For native Rebuild registry:
 
     REMOTE_NAME=origin
     REMOTE_TYPE_origin="rebuild"
     REMOTE_origin="<ABSOLUTE PATH TO REGISTRY ROOT DIRECTORY>"
+
+For Docker Hub registry:
+
+    REMOTE_NAME=origin
+    REMOTE_TYPE_origin="dockerhub"
+    REMOTE_origin="<NAMESPACE>/<REPOSITORY>"
 
 #### Examples
 
@@ -38,3 +44,10 @@ Native Rebuild registry:
     REMOTE_NAME=origin
     REMOTE_TYPE_origin="rebuild"
     REMOTE_origin="/mnt/rebuild-registry"
+
+Docker Hub:
+
+    user@localhost:~$ cat $HOME/.rbld/rebuild.conf
+    REMOTE_NAME=origin
+    REMOTE_TYPE_origin="dockerhub"
+    REMOTE_origin="rbld/environments"

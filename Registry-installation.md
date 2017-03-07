@@ -25,4 +25,4 @@ Consult [[Client configuration]] chapter for information regarding Rebuild confi
 
 ---
 
-In the case of the Docker Hub no local installation is needed. Just put your docker hub's account URL into the rebuild configuration file as described at [[Client configuration]] chapter.
+For Docker Hub, no local installation is needed. Just put your Docker Hub namespace and repository into the rebuild configuration file as described at [[Client configuration]] chapter.
