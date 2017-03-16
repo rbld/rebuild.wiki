@@ -4,9 +4,9 @@
 - [[Client installation]]
 - [[Client configuration]]
 - [[Client CLI]]
-  - [Acquisition and sharing of environments](Acquisition and sharing of rebuild environments)
-  - [Running environments](Running rebuild environments)
-  - [Creation of environments](Creation of rebuild environments)
+  - [[Acquisition and sharing of environments|Acquisition and sharing of rebuild environments]]
+  - [[Running environments|Running rebuild environments]]
+  - [[Creation of environments|Creation of rebuild environments]]
 - [[Registry installation]]
 - [[Contributor's area]]
 - [[Debugging and error reporting]]
