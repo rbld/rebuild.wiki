@@ -15,7 +15,7 @@ with conflicting build dependencies. Separate machines are heavy and fail to pro
 Rebuild utilises modern containerisation technologies carefully tuned to combine isolation missed by package managers
 with operation comfort and lightness missed by separate machines.
 
-The basic concept of rebuild is "environment". And you can [create, run and share](Client CLI) environments with rebuild.
+The basic concept of rebuild is "environment". And you can [[create, run and share|Client CLI]] environments with rebuild.
 
 Reach out to rebuild team at [rbld.io](http://rbld.io).
 
@@ -28,8 +28,8 @@ Distinctive feature of rebuild environments is seamless user experience. Working
 ## Start using Rebuild now!
 
 - Watch [rebuild demo on Youtube](https://www.youtube.com/playlist?list=PLitCksmK-G3PvyuFeC7F3JzcCCxHXusPb)
-- [Install Rebuild](Client installation)
-- [Use Rebuild CLI](Client CLI)
+- [[Install Rebuild|Client installation]]
+- [[Use Rebuild CLI|Client CLI]]
 - Visit [rbld.io](http://rbld.io) for the latest project news.
 
 ## What is rebuild's architecture?
