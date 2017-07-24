@@ -37,7 +37,11 @@ For the best experience following docker engine tuning is recommended
 
 ---
 
-Rebuild is available at rubygems.org:
+Make sure rake is available:
+
+    gem install rake
+
+Install Rebuild from rubygems.org:
 
     gem install rbld
 
