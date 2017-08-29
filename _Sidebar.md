@@ -14,3 +14,4 @@
   - [[creating and running NRF5 SDK | NRF5 SDK rebulid environment]]
   - [[creating and running Qiskit SDK | Quantum Information Software (Qiskit) rebuild environment]]
   - [[creating and running Raspberry Pi | Raspberry Pi raspbian rebulid environment]]
+  - [[creating and running BeagleBoard X15 | BeagleBoard X15 rebulid environment]]
