@@ -34,7 +34,7 @@ rbld rm bb-x15:initial
 rm -f ${{FILE_NAME}}.tar.xz
 ```
 
-## compiling code
+## Compiling code
 navigate to the directory where the Makefile is and run make like this:
 ```bash
 cd code-location
