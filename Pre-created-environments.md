@@ -1,6 +1,6 @@
-we have made a few pre-created environments on Docker Hub.
+We have made a few pre-created environments on Docker Hub.
 
-some of them need extra configuration outside the environment, read the wiki to find out:
+Some of them need extra configuration outside the environment, read the wiki to find out:
 * [NRF5](NRF5-SDK-rebulid-environment)
 * [BeagleBoard-X15](BeagleBoard-X15-rebulid-environment)
 * [Raspberry Pi](Raspberry-Pi-raspbia-rebulid-environment)
