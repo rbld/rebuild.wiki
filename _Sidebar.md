@@ -11,4 +11,5 @@
 - [[Contributor's area]]
 - [[Debugging and error reporting]]
 - Examples
-  - [[creating and running NRF5 SDK | https://github.com/20lives/rebuild/wiki/NRF5-SDK-rebulid-environment]]
+  - [[creating and running NRF5 SDK | NRF5 SDK rebulid environment]]
+  - [[creating and running Qiskit SDK | Quantum Information Software (Qiskit) rebuild environment]]
