@@ -1,5 +1,12 @@
 # NRF5 SDK rebulid environment
-## setting up the environment
+## Using premade environment
+This tutorial will explain how to create the NRF5 environment with rebuild, to only use the NRF5 sdk you can skip it and use the premade environment on dockerhub with only few simple steps (you might want read how to use it in '[running an example](#running-an-example)' below):
+```
+rbld search
+rbld deploy nrf5:13 #replace with search result version
+rbld run nrf5:13 -- make
+```
+## Setting up the environment
 First, we are going to download the latest SDK from here:
 https://developer.nordicsemi.com/nRF5_SDK/
 ```
@@ -54,8 +61,8 @@ let's commit the changes and delete the initial environment:
 rbld commit nrf5:initial --tag 13
 rbld rm nrf5:initial
 ```
-## running an example
-inside the sdk we will find many examples to start with, lets try 'simple timer' inside: peripheral/simple_timer/pca10040/blank/armgcc
+## Running an example
+Inside the sdk we will find many examples to start with, lets try 'simple timer' inside: peripheral/simple_timer/pca10040/blank/armgcc
 we need to edit the Makefile with the sd path variable we have.
 ```
 SDK_ROOT := $(NRF5_SDK_ROOT)
