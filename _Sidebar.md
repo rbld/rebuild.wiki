@@ -10,6 +10,6 @@
 - [[Registry installation]]
 - [[Contributor's area]]
 - [[Debugging and error reporting]]
-- Examples
+- [[Example environments]]
   - [[creating and running NRF5 SDK | NRF5 SDK rebulid environment]]
   - [[creating and running Qiskit SDK | Quantum Information Software (Qiskit) rebuild environment]]
