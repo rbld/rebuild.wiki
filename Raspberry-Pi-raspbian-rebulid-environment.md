@@ -27,7 +27,7 @@ rbld modify rpi-raspbian:initial
 rbld commit rpi-raspbian --tag v001
 ```
 
-## compiling code
+## Compiling code
 navigate to the directory where the Makefile is and run make like this:
 ```bash
 cd code-location
