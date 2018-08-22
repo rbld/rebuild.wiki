@@ -15,3 +15,5 @@
   - [[creating and running Qiskit SDK | Quantum Information Software (Qiskit) rebuild environment]]
   - [[creating and running Raspberry Pi | Raspberry Pi raspbian rebulid environment]]
   - [[creating and running BeagleBoard X15 | BeagleBoard X15 rebulid environment]]
+  - [[creating and running qemu-ga for Windows | QEMU Guest Agent for Windows Build Environment]]
+  
