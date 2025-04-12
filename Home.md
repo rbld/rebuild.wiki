@@ -17,8 +17,6 @@ with on operational comfort and lightness missed by separate machines.
 
 The basic concept of Rebuild is "environment". And you can [[create, run and share|Client CLI]] environments with Rebuild.
 
-Reach out to Rebuild team at [rbld.io](http://rbld.io).
-
 ## What can I use rebuild for?
 
 Rebuild is perfect for establishing build infrastructure for source code. Rebuild allows to create and share fast, isolated and immutable build environments. These environments may be used both locally and as a part of continuous integration systems.
@@ -30,7 +28,6 @@ A distinctive feature of rebuild environments is seamless user experience. Worki
 - Watch [rebuild demo on Youtube](https://www.youtube.com/playlist?list=PLitCksmK-G3PvyuFeC7F3JzcCCxHXusPb)
 - [[Install Rebuild|Client installation]]
 - [[Use Rebuild CLI|Client CLI]]
-- Visit [rbld.io](http://rbld.io) for the latest project news.
 
 ## What is rebuild's architecture?
 
